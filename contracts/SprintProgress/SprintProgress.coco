@@ -1,0 +1,122 @@
+coco SprintProgress
+
+// Per-user state (stored on each actor's context, NOT on the logic)
+state actor:
+    ch1_complete Bool
+    ch2_complete Bool
+    ch3_complete Bool
+    ch4_complete Bool
+    ch5_complete Bool
+    ch6_complete Bool
+    ch7_complete Bool
+    ch8_complete Bool
+    ch9_complete Bool
+    ch10_complete Bool
+    ch11_complete Bool
+    ch12_complete Bool
+    ch13_complete Bool
+    ch14_complete Bool
+    ch15_complete Bool
+    ch16_complete Bool
+    ch17_complete Bool
+    ch18_complete Bool
+    ch19_complete Bool
+    ch20_complete Bool
+
+// Global state (stored on the logic)
+state logic:
+    admin Identifier
+
+// Deploy: set admin
+endpoint deploy Init():
+    mutate Sender -> SprintProgress.Logic.admin
+
+// Enlist: initialize a new user's actor state (must be called before recording)
+endpoint enlist Register():
+    pass
+
+// ── Record endpoints (user calls from their own wallet) ──
+
+endpoint dynamic RecordChallenge1():
+    mutate true -> SprintProgress.Sender.ch1_complete
+
+endpoint dynamic RecordChallenge2():
+    mutate true -> SprintProgress.Sender.ch2_complete
+
+endpoint dynamic RecordChallenge3():
+    mutate true -> SprintProgress.Sender.ch3_complete
+
+endpoint dynamic RecordChallenge4():
+    mutate true -> SprintProgress.Sender.ch4_complete
+
+endpoint dynamic RecordChallenge5():
+    mutate true -> SprintProgress.Sender.ch5_complete
+
+endpoint dynamic RecordChallenge6():
+    mutate true -> SprintProgress.Sender.ch6_complete
+
+endpoint dynamic RecordChallenge7():
+    mutate true -> SprintProgress.Sender.ch7_complete
+
+endpoint dynamic RecordChallenge8():
+    mutate true -> SprintProgress.Sender.ch8_complete
+
+endpoint dynamic RecordChallenge9():
+    mutate true -> SprintProgress.Sender.ch9_complete
+
+endpoint dynamic RecordChallenge10():
+    mutate true -> SprintProgress.Sender.ch10_complete
+
+endpoint dynamic RecordChallenge11():
+    mutate true -> SprintProgress.Sender.ch11_complete
+
+endpoint dynamic RecordChallenge12():
+    mutate true -> SprintProgress.Sender.ch12_complete
+
+endpoint dynamic RecordChallenge13():
+    mutate true -> SprintProgress.Sender.ch13_complete
+
+endpoint dynamic RecordChallenge14():
+    mutate true -> SprintProgress.Sender.ch14_complete
+
+endpoint dynamic RecordChallenge15():
+    mutate true -> SprintProgress.Sender.ch15_complete
+
+endpoint dynamic RecordChallenge16():
+    mutate true -> SprintProgress.Sender.ch16_complete
+
+endpoint dynamic RecordChallenge17():
+    mutate true -> SprintProgress.Sender.ch17_complete
+
+endpoint dynamic RecordChallenge18():
+    mutate true -> SprintProgress.Sender.ch18_complete
+
+endpoint dynamic RecordChallenge19():
+    mutate true -> SprintProgress.Sender.ch19_complete
+
+endpoint dynamic RecordChallenge20():
+    mutate true -> SprintProgress.Sender.ch20_complete
+
+// ── Read progress (static = no tx, scoped to queried actor) ──
+
+endpoint static GetProgress() -> (ch1 Bool, ch2 Bool, ch3 Bool, ch4 Bool, ch5 Bool, ch6 Bool, ch7 Bool, ch8 Bool, ch9 Bool, ch10 Bool, ch11 Bool, ch12 Bool, ch13 Bool, ch14 Bool, ch15 Bool, ch16 Bool, ch17 Bool, ch18 Bool, ch19 Bool, ch20 Bool):
+    observe ch1 <- SprintProgress.Sender.ch1_complete
+    observe ch2 <- SprintProgress.Sender.ch2_complete
+    observe ch3 <- SprintProgress.Sender.ch3_complete
+    observe ch4 <- SprintProgress.Sender.ch4_complete
+    observe ch5 <- SprintProgress.Sender.ch5_complete
+    observe ch6 <- SprintProgress.Sender.ch6_complete
+    observe ch7 <- SprintProgress.Sender.ch7_complete
+    observe ch8 <- SprintProgress.Sender.ch8_complete
+    observe ch9 <- SprintProgress.Sender.ch9_complete
+    observe ch10 <- SprintProgress.Sender.ch10_complete
+    observe ch11 <- SprintProgress.Sender.ch11_complete
+    observe ch12 <- SprintProgress.Sender.ch12_complete
+    observe ch13 <- SprintProgress.Sender.ch13_complete
+    observe ch14 <- SprintProgress.Sender.ch14_complete
+    observe ch15 <- SprintProgress.Sender.ch15_complete
+    observe ch16 <- SprintProgress.Sender.ch16_complete
+    observe ch17 <- SprintProgress.Sender.ch17_complete
+    observe ch18 <- SprintProgress.Sender.ch18_complete
+    observe ch19 <- SprintProgress.Sender.ch19_complete
+    observe ch20 <- SprintProgress.Sender.ch20_complete

@@ -1,0 +1,1241 @@
+{
+  "syntax": 1,
+  "engine": {
+    "kind": "PISA",
+    "flags": [],
+    "version": "0.5.0"
+  },
+  "kind": "logic",
+  "elements": [
+    {
+      "ptr": 0,
+      "kind": "state",
+      "data": {
+        "mode": "logic",
+        "fields": [
+          {
+            "slot": 0,
+            "label": "admin",
+            "type": "identifier"
+          }
+        ]
+      }
+    },
+    {
+      "ptr": 1,
+      "kind": "state",
+      "data": {
+        "mode": "actor",
+        "fields": [
+          {
+            "slot": 0,
+            "label": "ch1_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 1,
+            "label": "ch2_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 2,
+            "label": "ch3_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 3,
+            "label": "ch4_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 4,
+            "label": "ch5_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 5,
+            "label": "ch6_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 6,
+            "label": "ch7_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 7,
+            "label": "ch8_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 8,
+            "label": "ch9_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 9,
+            "label": "ch10_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 10,
+            "label": "ch11_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 11,
+            "label": "ch12_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 12,
+            "label": "ch13_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 13,
+            "label": "ch14_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 14,
+            "label": "ch15_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 15,
+            "label": "ch16_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 16,
+            "label": "ch17_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 17,
+            "label": "ch18_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 18,
+            "label": "ch19_complete",
+            "type": "bool"
+          },
+          {
+            "slot": 19,
+            "label": "ch20_complete",
+            "type": "bool"
+          }
+        ]
+      }
+    },
+    {
+      "ptr": 2,
+      "deps": [
+        0
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "Init",
+        "mode": "dynamic",
+        "kind": "deploy",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            144,
+            0,
+            0,
+            132,
+            1,
+            155,
+            0,
+            1,
+            159,
+            0
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 3,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "Register",
+        "mode": "dynamic",
+        "kind": "enlist",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": []
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 4,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge1",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            0,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 5,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge2",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            1,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 6,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge3",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            2,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 7,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge4",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            3,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 8,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge5",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            4,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 9,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge6",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            5,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 10,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge7",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            6,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 11,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge8",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            7,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 12,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge9",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            8,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 13,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge10",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            9,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 14,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge11",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            10,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 15,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge12",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            11,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 16,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge13",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            12,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 17,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge14",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            13,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 18,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge15",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            14,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 19,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge16",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            15,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 20,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge17",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            16,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 21,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge18",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            17,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 22,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge19",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            18,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 23,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "RecordChallenge20",
+        "mode": "dynamic",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            19,
+            42,
+            2,
+            1,
+            98,
+            2,
+            2,
+            155,
+            1,
+            2,
+            159,
+            1
+          ]
+        },
+        "catches": []
+      }
+    },
+    {
+      "ptr": 24,
+      "deps": [
+        1
+      ],
+      "kind": "callable",
+      "data": {
+        "name": "GetProgress",
+        "mode": "static",
+        "kind": "invoke",
+        "accepts": [],
+        "returns": [
+          {
+            "slot": 0,
+            "label": "ch1",
+            "type": "bool"
+          },
+          {
+            "slot": 1,
+            "label": "ch2",
+            "type": "bool"
+          },
+          {
+            "slot": 2,
+            "label": "ch3",
+            "type": "bool"
+          },
+          {
+            "slot": 3,
+            "label": "ch4",
+            "type": "bool"
+          },
+          {
+            "slot": 4,
+            "label": "ch5",
+            "type": "bool"
+          },
+          {
+            "slot": 5,
+            "label": "ch6",
+            "type": "bool"
+          },
+          {
+            "slot": 6,
+            "label": "ch7",
+            "type": "bool"
+          },
+          {
+            "slot": 7,
+            "label": "ch8",
+            "type": "bool"
+          },
+          {
+            "slot": 8,
+            "label": "ch9",
+            "type": "bool"
+          },
+          {
+            "slot": 9,
+            "label": "ch10",
+            "type": "bool"
+          },
+          {
+            "slot": 10,
+            "label": "ch11",
+            "type": "bool"
+          },
+          {
+            "slot": 11,
+            "label": "ch12",
+            "type": "bool"
+          },
+          {
+            "slot": 12,
+            "label": "ch13",
+            "type": "bool"
+          },
+          {
+            "slot": 13,
+            "label": "ch14",
+            "type": "bool"
+          },
+          {
+            "slot": 14,
+            "label": "ch15",
+            "type": "bool"
+          },
+          {
+            "slot": 15,
+            "label": "ch16",
+            "type": "bool"
+          },
+          {
+            "slot": 16,
+            "label": "ch17",
+            "type": "bool"
+          },
+          {
+            "slot": 17,
+            "label": "ch18",
+            "type": "bool"
+          },
+          {
+            "slot": 18,
+            "label": "ch19",
+            "type": "bool"
+          },
+          {
+            "slot": 19,
+            "label": "ch20",
+            "type": "bool"
+          }
+        ],
+        "executes": {
+          "bin": [
+            132,
+            0,
+            145,
+            1,
+            0,
+            0,
+            5,
+            1,
+            0,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            1,
+            5,
+            1,
+            1,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            2,
+            5,
+            1,
+            2,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            3,
+            5,
+            1,
+            3,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            4,
+            5,
+            1,
+            4,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            5,
+            5,
+            1,
+            5,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            6,
+            5,
+            1,
+            6,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            7,
+            5,
+            1,
+            7,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            8,
+            5,
+            1,
+            8,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            9,
+            5,
+            1,
+            9,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            10,
+            5,
+            1,
+            10,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            11,
+            5,
+            1,
+            11,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            12,
+            5,
+            1,
+            12,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            13,
+            5,
+            1,
+            13,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            14,
+            5,
+            1,
+            14,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            15,
+            5,
+            1,
+            15,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            16,
+            5,
+            1,
+            16,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            17,
+            5,
+            1,
+            17,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            18,
+            5,
+            1,
+            18,
+            158,
+            1,
+            132,
+            0,
+            145,
+            1,
+            0,
+            19,
+            5,
+            1,
+            19,
+            158,
+            1
+          ]
+        },
+        "catches": []
+      }
+    }
+  ]
+}
